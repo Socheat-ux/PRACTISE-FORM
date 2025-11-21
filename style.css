@@ -1,0 +1,41 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: rgb(197, 234, 247);
+
+}
+.rect{
+    align-items: center;
+    width: 600px;
+    height: 600px;
+    border-radius: 20px;
+    background-color: white;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin: 20px;
+
+}
+
+.name, .password, .info, .source, .area{
+    display: flex;
+    justify-content: space-between;
+    gap: 2em;
+    
+}
+
+.firstname, .lastname, .email, .pass, .comfirm, .income, .range{
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;   
+    color: green;
+
+}
+
